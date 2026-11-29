@@ -1,0 +1,78 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    color: #4D4D4D;
+    font-style: normal;
+    line-height: 24px;
+    margin: 0;
+    font-optical-sizing: auto;
+    
+}
+
+.ul {
+    margin: 0;
+    list-style: none;
+    padding: 0;
+
+}
+
+
+
+h1, h2, h3, h4, .hero-title {
+  font-family: 'Semi Bold', sans-serif;
+  font-weight: 600;                                   /* акцентный шрифт для заголовков */
+}
+
+
+.none {
+    display: none !important;
+}
+
+.visually-hidden {
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    width: 0px;
+    height: 0px;
+    display: block;
+    margin-left: -10000px;
+    background: transparent;
+    font-size: 0;
+}
+
+.container {
+    width: 1152px;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+}
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;                                           /* Здесь задано плавная прокрутка страницы при переходах */
+}
+
+
+.button-icon {
+    padding: 12px;
+
+    img {
+        vertical-align: middle;                                      /* Здесь задается параметр чтобы иконка была посередине а не уезжала*/
+    }
+
+}
+
+button {
+    cursor: pointer;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+}

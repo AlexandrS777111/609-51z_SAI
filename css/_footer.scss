@@ -1,0 +1,159 @@
+.footer {
+    background-color: $secondary;
+    padding: 60px 0 20px;
+
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 80px;
+
+    @media (max-width: $breakpoint-lg) {
+        flex-wrap: wrap;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        row-gap: 40px;
+        column-gap: 100px;
+        margin-bottom: 40px;
+        justify-content: flex-start;
+    }
+}
+
+
+.footer-logo {
+    @media (max-width: $breakpoint-lg) {
+        width: 100%;
+        margin-bottom: 24px;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    
+}
+
+
+.footer-item {
+    h4 {
+        color: $white;
+        margin-bottom: 24px;
+        width: 600;
+        font-size: 20px;
+        line-height: 28px;
+        
+    }
+
+    .footer-item-links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        li {
+            line-height: 20px;
+        }
+
+        a {
+            color: $light;
+            font-size: 14px;
+    
+        }
+
+        a:hover {
+            opacity: .4;
+            transition: 300ms;
+        }
+    }
+
+    &:last-child {
+        text-align: right;
+
+        @media (max-width: $breakpoint-md) {
+            width: 100%;
+            text-align: left;
+        }
+    }
+
+}
+
+.footer-form {
+    margin-bottom: 24px;
+    overflow: hidden;
+    width: 291px;
+    border-radius: 8px;
+    background-color: $light-secondary;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    label {
+        width: 100%;
+
+    }
+    
+    .footer-form-input {
+        height: 44px;
+        width: 100%;
+        background: transparent;                                        /* Делаем прозрачным бэк инпута*/
+        padding: 12px;
+        padding-right: 0;
+        outline: none;
+        color: $white;
+        font-size: 14px;
+        line-height: 20px;
+
+        &::placeholder {
+            color: #D9DBE1;
+            
+        }
+
+    
+    }
+    .button-icon {
+        padding-left: 0px;
+    }
+}
+
+.footer-item-social {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+
+    a {                                                                  /* Чтобы все наши иконки встали посередине ровно*/
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $light-secondary;
+        border-radius: 50%;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        justify-content: flex-start;
+            
+    }
+}
+
+
+
+
+.footer-copyright {
+    text-align: center;
+    font-size: 14px;
+    line-height: 20px;
+
+    @media (max-width: $breakpoint-md) {
+        text-align: left;
+
+    }
+
+}
+
+
+
