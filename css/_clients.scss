@@ -1,0 +1,75 @@
+.clients {
+    padding: 100px 0 50px;
+
+    @media (max-width: $breakpoint-sm) {
+        padding: 60px 0 40px;
+    }
+}
+
+.clients h2 {
+    text-align: center;
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    color: $gray;
+    margin-bottom: 8px;
+
+    @media (max-width: $breakpoint-sm) {
+        font-size: 28px;
+    }
+
+
+}
+
+.clients p {
+    line-height: 24px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.clients-logos {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+
+    @media (max-width: $breakpoint-lg) {
+        gap: 36px;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        flex-wrap: wrap;
+        column-gap: 26px;
+        row-gap: 16px;
+        
+    }
+
+    @media (max-width: $breakpoint-sm) {
+        flex-wrap: wrap;
+        column-gap: 26px;
+        row-gap: 16px;
+        
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
