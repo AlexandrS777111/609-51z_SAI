@@ -1,0 +1,93 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    color: $gray;
+    font-style: normal;
+    line-height: 24px;
+    margin: 0;
+    font-optical-sizing: auto;
+    
+}
+
+.container {
+    max-width: 1152px;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+    @media (max-width: $breakpoint-xl) {
+        max-width: $container-lg;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+        max-width: $container-md;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        max-width: $container-sm;
+    }
+
+    @media (max-width: $breakpoint-sm) {
+        max-width: $container-sm;
+        padding: 0 12px;
+    }
+
+}
+
+.ul {
+    margin: 0;
+    list-style: none;
+    padding: 0;
+
+}
+
+h1, h2, h3, h4, .hero-title {
+  font-family: 'Semi Bold', sans-serif;
+  font-weight: 600;                                                /* акцентный шрифт для заголовков */
+
+}
+
+.none {
+    display: none !important;
+}
+
+.visually-hidden {
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    width: 0px;
+    height: 0px;
+    display: block;
+    margin-left: -10000px;
+    background: transparent;
+    font-size: 0;
+}
+
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;                                           /* Здесь задано плавная прокрутка страницы при переходах */
+}
+
+.button_icon {
+    padding: 12px;
+
+    img {
+        vertical-align: middle;                                      /* Здесь задается параметр чтобы иконка была посередине а не уезжала*/
+    }
+
+}
+
+button {
+    cursor: pointer;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+}
